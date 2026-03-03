@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**arfiya-ansari/Arfiya-Ansari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Arfiya Ansari
 
-Here are some ideas to get you started:
+🚀 Python Full Stack & Frontend Developer  
+🌱 Currently Learning Machine Learning & AI  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Tech Stack
+
+- Python  
+- Django  
+- React  
+- HTML  
+- CSS  
+- JavaScript  
+- MySQL  
+
+---
+
+## 🔥 Projects
+
+### 👁️ OptiGuard - Glaucoma Detection AI Project  
+AI-based system for detecting glaucoma using image analysis.
+
+### 👗 Clothing Website  
+E-commerce website built using React & backend integration.
+
+### ⌚ Watches Website  
+Modern product showcase website with responsive design.
+
+### 🍔 Food Website  
+Food ordering UI inspired by Zomato/Swiggy style layout.
+
+### 🤖 Prompty AI Website  
+AI-powered website for generating smart prompts and content.
+
+---
+
+## 📫 Contact Me
+
+📧 arfiyaansari36@gmail.com
